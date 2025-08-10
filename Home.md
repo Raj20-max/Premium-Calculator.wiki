@@ -106,7 +106,11 @@ Edit
 git push origin feature-name
 
 Open a Pull Request
-Screenshot
+
+
+
+
+
 <img width="601" height="908" alt="Screenshot 2025-08-10 193214" src="https://github.com/user-attachments/assets/54bf6891-bb2a-4fc9-b7f6-039664910402" />
 
 
